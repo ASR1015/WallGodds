@@ -1,7 +1,7 @@
 import React from "react";
 import NavBar from "../CommonModule/NavBarModule/NavBar";
 import styles from "./Aboutus.module.css";
-import Footer from "./Footer";
+import Footer from "../Footer/Footer";
 
 const Aboutus = () => {
     return (

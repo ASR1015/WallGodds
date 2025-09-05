@@ -6,6 +6,7 @@ import Mobile from "./MobileSection/Mobile"
 import Tablet from "./TabletSection/Tablet"
 import Desktop from "./DesktopSection/Desktop"
 import SideBar from "./SideBarModule/SideBar"
+import Footer from "../Footer/Footer"
 
 const Gallery = () => {
     const galleryContentRef = useRef(null)
@@ -47,6 +48,7 @@ const Gallery = () => {
                     <div className={Styles.blendOverlay2} style={{ opacity: showBlend ? 1 : 0 }} />
                 </div>
             </div>
+            <Footer />
         </div>
     )
 }
